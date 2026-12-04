@@ -1,13 +1,13 @@
 # TEAMWERK · Öffentliches Wissen
 
-Öffentliches Wissen von TEAMWERK offene Werkstatt e.V. aus Aschheim: Vereinsbeschreibung, Angebote, Anleitungen und Textbausteine. Diese Inhalte darf jede und jeder lesen. Sie sind auch die Grundlage für Website, Social Media und die KI-Suche ohne Anmeldung.
+Öffentliches Wissen von TEAMWERK offene Werkstatt e.V. aus Aschheim: Vereinsbeschreibung, Angebote, Anleitungen und Pressematerial. Diese Inhalte darf jede und jeder lesen. Sie sind auch die Grundlage für Website, Social Media und die KI-Suche ohne Anmeldung.
 
 | Ordner | Inhalt |
 |---|---|
 | `verein/` | Wer wir sind, was wir machen, wie man mitmacht |
 | `angebote/` | Werkstattabende, Kurse, Repair-Café, Angebote für Schulen |
 | `anleitungen/` | Anleitungen zu Geräten und Abläufen, ohne Personenbezug |
-| `textbausteine/` | Selbstbeschreibung, Begriffe, Fakten für Texte und Anträge |
+| `presse/` | Kurzbeschreibung, Fakten und Bilder für Presse und Partner |
 
 ## Regeln
 

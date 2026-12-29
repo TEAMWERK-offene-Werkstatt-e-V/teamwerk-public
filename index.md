@@ -9,6 +9,7 @@ Eine Zeile pro Seite, automatisch erzeugt (`python scripts/vereinswissen.py inde
 ## angebote
 
 - [angebote](angebote/README.md)
+- [Geräte und Sicherheit: die Geräte-Ampel](angebote/geraete.md)
 
 ## anleitungen
 

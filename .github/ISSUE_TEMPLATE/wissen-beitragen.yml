@@ -1,0 +1,46 @@
+name: Wissen beitragen
+description: Etwas festhalten, das andere im Verein wissen sollten
+title: "[Eingang] "
+labels:
+  - eingang
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bitte **keine Namen, E-Mail-Adressen, Telefonnummern oder Zugangsdaten**. Rollen statt Namen (z. B. „Kassenwart/in“).
+        Wird beim monatlichen Ordnungstermin einsortiert.
+  - type: dropdown
+    id: art
+    attributes:
+      label: Was ist es?
+      options:
+        - Wissen oder Ablauf (so machen wir das)
+        - Neue Information oder Änderung
+        - Fehler oder Veraltetes auf einer Seite
+        - Link oder Quelle
+        - Gesprächsnotiz
+    validations:
+      required: true
+  - type: input
+    id: bereich
+    attributes:
+      label: Zu welchem Thema oder Bereich?
+      description: z. B. Werkstatt, Kurse, Repair-Café, Öffentlichkeitsarbeit, IT, Organisation
+  - type: textarea
+    id: inhalt
+    attributes:
+      label: Inhalt
+      description: Was sollen andere wissen?
+    validations:
+      required: true
+  - type: input
+    id: quelle
+    attributes:
+      label: Quelle oder Link
+      placeholder: optional
+  - type: input
+    id: seite
+    attributes:
+      label: Betroffene Seite
+      description: Falls es eine bestehende Seite ergänzt oder korrigiert
+      placeholder: optional

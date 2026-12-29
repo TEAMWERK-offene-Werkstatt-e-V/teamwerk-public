@@ -1,0 +1,24 @@
+name: Thema parken
+description: Eine Idee oder ein Thema für später festhalten
+title: "[Geparkt] "
+labels:
+  - geparkt
+body:
+  - type: textarea
+    id: thema
+    attributes:
+      label: Thema oder Idee
+    validations:
+      required: true
+  - type: input
+    id: wiedervorlage
+    attributes:
+      label: Wann wieder ansehen?
+      description: Datum oder Anlass, z. B. „wenn das Gerüst steht“
+    validations:
+      required: true
+  - type: input
+    id: bezug
+    attributes:
+      label: Bezug (Seite, Projekt, Link)
+      placeholder: optional

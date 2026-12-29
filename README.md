@@ -15,3 +15,8 @@
 - Keine personenbezogenen Daten, keine internen Zahlen, keine Zugangsdaten.
 - Kopfzeile auf jeder Seite: Stand vom, Quelle, Status, Ablaufdatum. Keine YAML-Header.
 - Sprache Deutsch, kurz und verständlich; einfache Sprache, wo möglich.
+
+## Was möchtest du tun?
+
+- [Alle Seiten (Index)](index.md) · Für KI: [AGENTS.md](AGENTS.md)
+- [Hinweis oder Korrektur melden](https://github.com/TEAMWERK-offene-Werkstatt-e-V/teamwerk-public/issues/new?template=wissen-beitragen.yml)

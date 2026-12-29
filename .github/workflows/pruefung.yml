@@ -1,0 +1,24 @@
+name: Vereinswissen prüfen
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Regeln prüfen (Testlauf – nichts blockieren)
+        env:
+          STUFE: public
+          STRENG: "0"
+        run: python scripts/vereinswissen.py pruefen

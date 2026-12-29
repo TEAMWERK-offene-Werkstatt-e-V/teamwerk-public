@@ -1,0 +1,27 @@
+name: Aufgabe oder Frist
+description: Etwas, das erledigt werden muss
+title: "[Aufgabe] "
+labels:
+  - aufgabe
+body:
+  - type: textarea
+    id: was
+    attributes:
+      label: Was ist zu tun?
+    validations:
+      required: true
+  - type: input
+    id: frist
+    attributes:
+      label: Bis wann?
+      placeholder: TT.MM.JJJJ, optional
+  - type: input
+    id: rolle
+    attributes:
+      label: Welche Rolle kümmert sich?
+      placeholder: optional, Rolle statt Name
+  - type: input
+    id: bezug
+    attributes:
+      label: Bezug (Seite, Projekt, Link)
+      placeholder: optional

@@ -18,8 +18,10 @@ Eine Zeile pro Seite, automatisch erzeugt (`python scripts/vereinswissen.py inde
 ## presse
 
 - [presse](presse/README.md)
+- [Pressespiegel](presse/pressespiegel.md)
 
 ## verein
 
 - [verein](verein/README.md)
+- [Über TEAMWERK](verein/ueber-uns.md)
 
